@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Elakkiya Portfolio</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    </head>
+    <body>
+        <div class="homefull" style="height: 100vh;">
+        <header>
+            <section id="home">
+            <div class="navbar">
+            <div href="#home" class="logo">
+                ELAKKIYA <span>M</span>
+            </div>
+
+            <div class="icons">
+
+                <a href="#">Home</a>
+                <a href="#about">About me</a>
+                <a href="#project">Projects</a>
+                <a href="#contact">Contact Me</a>
+            </div>
+                <a href="resume.html" class="resume">View Resume</a>
+
+    </div>
+        </header>
+        <div class="container">
+            <div class="content">
+                <h1>Hi, It's <span>Elakkiya</span></h1>
+                <h2>From <span>Coimbatore</span></h2>
+                <p>
+                    passionate student interested in coding and technology. I love solving problems, building projects, and constantly learning new skills. Eager to explore the world of programming and innovation!
+                </p>
+    
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/elakkiya-m-99146b273/"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Elakkiya1607"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+    
+                <div class="buttons">
+                    <a href="#contact" class="btn contact">Contact</a>
+                </div>
+            </div>
+            <div class="image-container">
+                <img src="profile.jpeg" alt="Profile Image">
+            </div>
+        </div>
+    </div>
+    </section>
+<section id="about">
+    <div class="aboutfull" style="height: 100vh; display:flex; align-items: center; ">
+        <div class="about-me-container">
+        <div class="image-container" style="margin-top: -80px;">
+            <img src="profile.jpeg" alt="profile Image">
+        </div>
+        <div class="about-content">
+            <h1>About <span>Me</span></h1>
+            <p>Hi, I'm Elakkiya! A passionate Computer Science student at Sri Ramakrishna Institute of Technology, always eager to decode challenges and craft innovative solutions. I thrive on exploring new technologies and turning ideas into reality.</p>
+            <div class="tabs">
+                <button class="tab active" onclick="showTab('skills')">Skills</button>
+                <button class="tab" onclick="showTab('experience')">Experience</button>
+                <button class="tab" onclick="showTab('education')">Education</button>
+            </div>
+            <div class="tab-content" id="skills">
+                <ul>
+                    <li><i class="fas fa-code"></i> C/C++</li>
+                    <li><i class="fab fa-java"></i> Java</li>
+                    <li><i class="fab fa-html5"></i> HTML</li>
+                    <li><i class="fab fa-css3-alt"></i> CSS</li>
+                    <li><i class="fab fa-js"></i> JavaScript</li>
+                </ul>
+            </div>
+            <div class="tab-content" id="experience" style="display: none;">
+                <h3 >Internship</h3>
+                <p>I completed a 15-day digital marketing internship,where I gained hands-on experience in SEO,social media marketing,and content strategy.I worked on optimizing website traffic,creating engaging content,and analyzing marketing trends to enhance brand visibility.</p>
+            </div>
+            <div class="tab-content" id="education" style="display: none;">
+                <pre><h3>SSLC                                                                2019-2020</h3></pre>
+                <p>SAV Balakrishna Matricluation Hr Sec School</p>
+                <pre><h3>HSC                                                                 2019-2020</h3></pre>
+                <p>SAV Balakrishna Matricluation Hr Sec School</p>
+                <pre><h3>Bachelor Degree                                             2019-2020</h3></pre>
+                <p>B.E. Computer Science and Engineering at Sri Ramakrishna Institute of Technology, Coimbatore</p>
+            </div>
+        </div>
+    </div> 
+</div>
+</section>
+<section id="project" >
+    <div class="projectsfull" style="height: 100vh; display: grid; place-items: center;">
+    <h1 style="color: yellow; text-align: center; margin-bottom: -70px;">PROJECTS</h1>
+    <div class="project-container">
+        <div class="project-card">
+            <img src="sih.jpeg" alt="SIH PROJECT">
+            <p>"Navigation for Railway Station Facilities and Locations" is a project help passengers easily find facilities and important locations within a railway station. It provides an intuitive interface for users to navigate platforms, restrooms, ticket counters, and other essential services efficiently.</p>
+        </div>
+        <div class="project-card">
+            <img src="techgium.jpeg" alt="SIH PROJECT">
+            <p>Insomnix is an app designed to help people with chronic insomnia by providing scientifically backed solutions for better sleep. It includes features like sleep tracking, guided meditation, and personalized sleep schedules to improve overall rest quality.</p>
+        </div>
+        <div class="project-card">
+            <img src="portfoliofront.png" alt="Website design">
+            <p>This portfolio is developed using modern web technologies to showcase my projects, skills, and experience. It features a sleek design with smooth navigation for a seamless user experience.</p>
+        </div>
+    </div>
+</div>
+</section>
+<section id="contact">
+    <div class="projectsfull" style="height: 100vh; display: grid; place-items: center;">
+<div class="contact-container">
+    <h2 style="text-align: center;">CONTACT <span>ME</span></h2>
+    <form action="https://formsubmit.co/elakkiya1607@gmail.com" method="POST">
+    <div class="contact-form">
+        <div class="left-form">
+            <input type="text" name="name">
+            <input type="email" name="email">
+            <!-- <input type="tel" placeholder="Phone Number"> -->
+            <input type="text" name="subject">
+        </div>
+        <div class="right-form">
+            <textarea placeholder="Your message" name="message"></textarea>
+            <button type="submit">Send Message</button>
+        </div>
+    </div>
+    </form>
+</div>
+
+</div>
+</section>
+    <script src="script.js"></script>  
+    </body>
+</html>
